@@ -18,8 +18,7 @@ All text (profile, experience, highlights, skills, process, education) lives in
 
 ## Structure
 
-- `src/App.jsx`: page shell, intro gate, scroll tracking
-- `src/components/Loader.jsx`: percentage loader with press-and-hold entry
+- `src/App.jsx`: page shell and scroll tracking
 - `src/components/DataField.jsx`: animated canvas background of linked data points
 - `src/components/Chrome.jsx`: nav, chapter HUD, cursor
 - `src/components/Sections.jsx`: Hero, Stack, Experience, Highlights, Process, Contact
